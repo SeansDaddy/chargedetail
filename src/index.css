@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-800 rounded-full hover:bg-gray-700 transition-colors;
+}
+
+/* Custom checkbox styling for dark theme */
+input[type="checkbox"] {
+  @apply appearance-none w-4 h-4 border border-gray-600 rounded bg-[#1a1e2a] checked:bg-blue-600 checked:border-blue-600 cursor-pointer relative;
+}
+
+input[type="checkbox"]:checked::after {
+  content: '✓';
+  @apply absolute inset-0 flex items-center justify-center text-white text-[10px];
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AuditDash Operations Dashboard",
+  "description": "A high-precision operations and audit dashboard for monitoring charging station performance, featuring real-time metrics, anomaly detection, and nested data tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
